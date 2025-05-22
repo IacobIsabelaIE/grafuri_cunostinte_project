@@ -1,0 +1,10 @@
+Library import - Result        5/10/2025  7:14:32 PM
+
+Import of file "C:\Users\Isa\Downloads\Modelling tool source Empty (import this to start creating a new tool).abl":
+Import has been successful.
+
+The following libraries have been imported
+and saved in the database:
+- ADOxx 1.5 Experimentation Library empty
+- ADOxx 1.5 Dynamic Experimentation Library empty
+- ADOxx 1.5 Static Experimentation Library empty
