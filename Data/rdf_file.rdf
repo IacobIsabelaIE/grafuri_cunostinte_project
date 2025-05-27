@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:ado="http://www.adoxx.org/ado#">
+   <ado:Model rdf:about="mod.29803">
+      <ado:name>Character Interaction Model - test2</ado:name>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1b1">
+            <ado:name>Version number</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1b3">
+            <ado:name>Author</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>director</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1b5">
+            <ado:name>Creation date</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>28.05.2025, 00:23</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1b7">
+            <ado:name>Date last changed</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>28.05.2025, 00:25:27</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1b9">
+            <ado:name>Last user</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>director</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c11">
+            <ado:name>Keywords</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c13">
+            <ado:name>Comment</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c15">
+            <ado:name>Model type</ado:name>
+            <ado:type>ENUMERATION</ado:type>
+            <ado:value>Current model</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c17">
+            <ado:name>State</ado:name>
+            <ado:type>ENUMERATION</ado:type>
+            <ado:value>In process</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c19">
+            <ado:name>Reviewed on</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c21">
+            <ado:name>Reviewed by</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c23">
+            <ado:name>Description</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c25">
+            <ado:name>Number of objects and relations</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>10</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c27">
+            <ado:name>World area</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>w:21.49cm h:27.84cm minw:5cm minh:5cm</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c29">
+            <ado:name>Grid</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c31">
+            <ado:name>Zoom</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>100</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c33">
+            <ado:name>Viewable area</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>VIEW representation:graphic GRAPHIC x:-16 y:-16 w:2168 h:1390 scale:1 TABLE</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c35">
+            <ado:name>Current mode</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c37">
+            <ado:name>Base name</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>Character Interaction Model - test2</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c39">
+            <ado:name>Access state</ado:name>
+            <ado:type>ENUMERATION</ado:type>
+            <ado:value>write</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c41">
+            <ado:name>Current page layout</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c43">
+            <ado:name>Connector marks</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c45">
+            <ado:name>Type</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>Character Interaction Model</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c47">
+            <ado:name>Change counter</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>82</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c49">
+            <ado:name>Font size</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>0</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c51">
+            <ado:name>Context of version</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c53">
+            <ado:name>Position</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c55">
+            <ado:name>External tool coupling</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b1b1c57">
+            <ado:name>__GfxThumb__</ado:name>
+            <ado:type>CLOB</ado:type>
+            <ado:value>iVBORw0KGgoAAAANSUhEUgAAAMYAAAEACAIAAABnP54XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAGrklEQVR4nO3dMXLbRhiG4X9n0rrXAYhCnUa3kA+wW/oGSlpVBJr0Pga2z+ga7lCQdYa3QIqVYIiJI439/QC5eJ+KluShCL9cLEBgHcZxNEDnt7V/AdSGpCBGUhAjKYiRFMRICmIkBTGSghhJQYykIEZSECMpiJEUxEgKYiQFMZKCGElBjKQgRlIQIymIkRTESApiJAUxkoIYSUGMpCBGUhBzTyqEYGZ938cYvZ8LxbrbPPgtszG9MDNLKRlh+buEbe41SoUQygszsxhjjDHnXF4kVTm5kG3uu+Obv5IYY3l5cLX6NndJav52MTsebbc7Ho+2G8cxhGCn0/3jY/nKbufx/Fv0zjY3i/f3x0W2t+MoFWM0Oz4/H5rG7HA4NDt7/mpm306n++fno9mhoSixf21zOzybmX07nT79dTA72O8P3tvcJanv74x431hzOBysaZrdsWn+ePry5W+7MTNrmoagdH6wzXdNE74+PZ1uzD7Zw8PDAr+J90mE3e7Bdva9nbvPn/9keu7rfJvf3N09LrjNHU8idKGb//G2vy0POOLzMz8jNT+hUM8R35TRkIbygJ5cjeOYcx7SkC3PTygs+Tu4nz2PMeW8zmvbphhjl7rp8fK/AJ/xVWutN7BvUkMautSaDa7PgrkudPux7UKbLdc2Su3Hfc55vuPDFizwgQyf620Lc6mqdKErR9m3/W057lv+zUxS1SoTj+Wfl6SqcpZRbdNzrGKav66FpCBGUhAjKYiRFMRICmIkBTHHpMolYOUKv3KxPR/LbIHXHTJm1lprZmZteZxSSikRVvX0SYUQXmN6o3yRu0OrJ07qRz1NynBlVFUvpucQUyb17hBVMFDVjVEKYiQFMZKCGElBTJlUWenh3Rl6a+1s2RrUZrVRisO9WomTenegYoiqnn6UmhY6Ogur/HH5hUSwMK8ly6aFR/dm9nZwoqe6ec2lphVty90aDE7bwQ3sEOO8FMRICmIkBTGSghhJQYykIEZSEHNMqqzIVk5IvT7m7FT9GKUg5ruicBc6izakYfpvGlC95UYp9nobwY4PYr5J7cd9F4y93qYsNEqx19sOdnwQc19fysx661lfajtc/tfQ/7/2nLD8hZxX286sLwUx1peCGNNziLG+FMQYpSBGUhAjKYiRFMRYXwpirC8FMdaXghjrS0HMcX2pIQ3zL7K+1EY4ri/VpXKjVcq5L3kR0xZwEgFivkkNaehSaza8+5Oohu99fDnnsuPzexZcGhZWhBhzKYiRFMRIqipd6MzMrDUbXk/iLD3lIKnanJ0LXB7rS1VpNMtrPTejVJ3KpxerPDXrS9VmSMNaMRWsL1WDaa0Am308f/atxe7zZsd39UII88uI0pDefPv1W4vd6OayJsJcmZgbo5SDlxGo/fBfaM38hyvWl7pWZ4PTh7Rm/sMVO76r9DM9TVrfqlhfCmKsL3V9fmmImrRe/xasL3VlND2Z4+6P9aUgxvQcYuusL3X2oQGfKM+VC1Sud5usNkpNn/qtdQ3GxSrX7M/fdVNesolU4TOdWnPHl1I0s9a6lGJK7/74prz5N25TV/Lq+/7885bLs2ZS42g55yFZ3692cc/Fmg/e13Udx2pJnU2nrnTe4GGaS82/6LLj88H6UhenzKXsv95mL0uYtKJnas+vhJFgfalLtOTGufRTnawvBdaXgpjj+lLp7YkB1peSkE2nfCZS5n1VZ5lmTohJ5Verah13Fwsss4ELdX2X4MHPL+3+3HZ5hfvtDPDz07czmOcOhKSu28thUPuBH20XOkIiqRrMbw19k9fs8WKnb0iqEtPB9fzczdmcaZmjJZKq0PzczfIH3SQFMU4iQIykIEZSECMpiJEUxEgKYiQFMZKCGElBjKQgRlIQIymIkRTESApiJAUxkoIYSUGMpCBGUhAjKYiRFMRICmIkBTGSghhJQYykIEZSECMpiJEUxEgKYiQFMZKCGElBjKQgRlIQIymIkRTESApiJAUxkoIYSUGMpCBGUhAjKYiRFMRICmIkBTGSghhJQYykIEZSECMpiJEUxEgKYiQFMZKCGElBjKQgRlIQIymIkRTESApiJAUxkoIYSUGMpCBGUhAjKYiRFMRICmIkBTGSghhJQYykIEZSECMpiJEUxEgKYiQFMZKCGElBjKQgRlIQIymIkRTESApiJAUxkoIYSUGMpCBGUhAjKYiRFMRICmIkBTGSghhJQYykIEZSECMpiJEUxEgKYiQFMZKCGElBjKQgRlIQIymIkRTESApiJAUxkoIYSUGMpCBGUhD7B5JTc/fgI0r+AAAAAElFTkSuQmCC</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+   </ado:Model>
+   <ado:Model rdf:about="mod.28604">
+      <ado:name>Episode Content Model</ado:name>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1b1">
+            <ado:name>Version number</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1b3">
+            <ado:name>Author</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>director</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1b5">
+            <ado:name>Creation date</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>10.05.2025, 20:45</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1b7">
+            <ado:name>Date last changed</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>28.05.2025, 00:27:06</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1b9">
+            <ado:name>Last user</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>director</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c11">
+            <ado:name>Keywords</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c13">
+            <ado:name>Comment</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c15">
+            <ado:name>Model type</ado:name>
+            <ado:type>ENUMERATION</ado:type>
+            <ado:value>Current model</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c17">
+            <ado:name>State</ado:name>
+            <ado:type>ENUMERATION</ado:type>
+            <ado:value>In process</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c19">
+            <ado:name>Reviewed on</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c21">
+            <ado:name>Reviewed by</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c23">
+            <ado:name>Description</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c25">
+            <ado:name>Number of objects and relations</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>15</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c27">
+            <ado:name>World area</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>w:21.49cm h:27.84cm minw:5cm minh:5cm</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c29">
+            <ado:name>Grid</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c31">
+            <ado:name>Zoom</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>128</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c33">
+            <ado:name>Viewable area</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>VIEW representation:graphic GRAPHIC x:-16 y:-16 w:2168 h:1390 scale:1.2762815625 TABLE</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c35">
+            <ado:name>Current mode</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c37">
+            <ado:name>Base name</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>Episode Content Model</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c39">
+            <ado:name>Access state</ado:name>
+            <ado:type>ENUMERATION</ado:type>
+            <ado:value>write</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c41">
+            <ado:name>Current page layout</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c43">
+            <ado:name>Connector marks</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c45">
+            <ado:name>Type</ado:name>
+            <ado:type>STRING</ado:type>
+            <ado:value>Episode Content Model</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c47">
+            <ado:name>Change counter</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>152</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c49">
+            <ado:name>Font size</ado:name>
+            <ado:type>INTEGER</ado:type>
+            <ado:value>0</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c51">
+            <ado:name>Context of version</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c53">
+            <ado:name>Position</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c55">
+            <ado:name>External tool coupling</ado:name>
+            <ado:type>STRING</ado:type>
+         </ado:Attribute>
+      </ado:modelAttribute>
+      <ado:modelAttribute>
+         <ado:Attribute rdf:nodeID="attrw1ab1b1b3b1c57">
+            <ado:name>__GfxThumb__</ado:name>
+            <ado:type>CLOB</ado:type>
+            <ado:value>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</ado:value>
+         </ado:Attribute>
+      </ado:modelAttribute>
+   </ado:Model>
+   <ado:Instance rdf:about="obj.29808">
+      <ado:class>Start</ado:class>
+      <ado:name>Start-29808</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:3.5cm y:3.5cm index:1</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29811">
+      <ado:class>Stop</ado:class>
+      <ado:name>Stop-29811</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:17cm y:3.5cm index:2</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29817">
+      <ado:class>Character</ado:class>
+      <ado:name>Maria</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:3.5cm y:6.5cm index:4</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29821">
+      <ado:class>Character</ado:class>
+      <ado:name>Ioan</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:3.5cm y:10cm index:5</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29824">
+      <ado:class>Character</ado:class>
+      <ado:name>Daniel</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:3.5cm y:13.5cm index:6</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29829">
+      <ado:class>Episode</ado:class>
+      <ado:name>Episodul 3: Pacea</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:17cm y:13.5cm index:9</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29203">
+      <ado:class>Start</ado:class>
+      <ado:name>Start-29203</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:1.5cm y:3.5cm index:1</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29206">
+      <ado:class>Content_type</ado:class>
+      <ado:name>Alien</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:5.5cm y:3.5cm index:2</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29210">
+      <ado:class>Genre</ado:class>
+      <ado:name>Genre</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:10cm y:3.5cm index:4</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29214">
+      <ado:class>Character</ado:class>
+      <ado:name>Maria</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:5.5cm y:6.5cm index:6</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29218">
+      <ado:class>Episode</ado:class>
+      <ado:name>Episodul: Marea Neagra</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:5.5cm y:11cm index:7</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29222">
+      <ado:class>Description</ado:class>
+      <ado:name>Description</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:10.5cm y:11cm index:9</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29226">
+      <ado:class>Stop</ado:class>
+      <ado:name>Stop</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:15.5cm y:11cm index:11</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+   <ado:Instance rdf:about="obj.29230">
+      <ado:class>Content_type</ado:class>
+      <ado:name>Content_type</ado:name>
+      <ado:attribute>
+         <ado:name>Position</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value>NODE x:13cm y:3.5cm index:13</ado:value>
+      </ado:attribute>
+      <ado:attribute>
+         <ado:name>External tool coupling</ado:name>
+         <ado:type>STRING</ado:type>
+         <ado:value/>
+      </ado:attribute>
+   </ado:Instance>
+</rdf:RDF>
